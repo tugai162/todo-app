@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 const todoTasks = ['Первая задача'];
 
 function addTask(task) {
@@ -6,4 +5,13 @@ function addTask(task) {
     console.log(`Задача "${task}" добавлена`);
     return todoTasks;
 }
->>>>>>> 8ef686c7e9262190cc04a85de25c2bb01eb170d6
+
+function removeTask(index) {
+    if (index >= 0 && index < todoTasks.length) {
+        const removed = todoTasks.splice(index, 1);
+        console.log(`Задача "${removed}" удалена`);
+    } else {
+        console.log("Неверный индекс");
+    }
+    return todoTasks;
+}
